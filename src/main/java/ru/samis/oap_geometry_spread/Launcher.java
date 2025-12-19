@@ -13,7 +13,7 @@ public class Launcher {
     }
 
     public void launch(){
-        log.info("Start calculating geometry spread");
+        log.info("Start calculating geometry spread.");
         geometrySpreadApp.run();
     }
 }
